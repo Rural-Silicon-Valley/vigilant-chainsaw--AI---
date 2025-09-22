@@ -1,0 +1,13 @@
+{
+  "venvPath": "./backend",
+  "venv": ".venv",
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "standard",
+  "reportMissingTypeStubs": false,
+  "executionEnvironments": [
+    {
+      "root": "backend",
+      "extraPaths": ["backend/app"]
+    }
+  ]
+}
